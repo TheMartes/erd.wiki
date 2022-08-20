@@ -1,5 +1,7 @@
-# Port for services in local env.
+# Ports for services in local env.
 
-| Service  | Port |
-|----------|------|
-|  Elastic | 9200 |
+| Service       	| Port   	|
+|---------------	|--------	|
+| ElasticSearch 	| :9200  	|
+| NSQ Admin     	| :4171  	|
+| MongoDB       	| :27017 	|
